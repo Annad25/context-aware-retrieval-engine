@@ -1,0 +1,230 @@
+{
+  "summary": {
+    "queries": 5,
+    "strategy_a": {
+      "hit_at_1": 5,
+      "hit_at_3": 5
+    },
+    "strategy_b": {
+      "hit_at_1": 5,
+      "hit_at_3": 5
+    },
+    "mrr": {
+      "strategy_a": 1.0,
+      "strategy_b": 1.0
+    },
+    "mean_confidence_delta": 0.1931
+  },
+  "cases": [
+    {
+      "query": "How does the system handle peak load?",
+      "target_chunk_title": "Managing Traffic and High Availability",
+      "expanded_query": "How does the platform absorb sudden surges in traffic? Capacity scaling under load, request distribution across the fleet, and reliability during demand peaks.",
+      "strategy_a": {
+        "results": [
+          {
+            "title": "Managing Traffic and High Availability",
+            "similarity": 0.4237
+          },
+          {
+            "title": "State Management and Caching",
+            "similarity": 0.2822
+          },
+          {
+            "title": "Deployment and CI/CD Methodology",
+            "similarity": 0.2272
+          }
+        ],
+        "target_rank": 1,
+        "target_similarity": 0.4237
+      },
+      "strategy_b": {
+        "results": [
+          {
+            "title": "Managing Traffic and High Availability",
+            "similarity": 0.4338
+          },
+          {
+            "title": "Deployment and CI/CD Methodology",
+            "similarity": 0.2574
+          },
+          {
+            "title": "Observability and Event Telemetry",
+            "similarity": 0.2525
+          }
+        ],
+        "target_rank": 1,
+        "target_similarity": 0.4338
+      },
+      "confidence_delta": 0.0101
+    },
+    {
+      "query": "What happens if a developer's laptop gets stolen?",
+      "target_chunk_title": "Identity and Zero-Trust Security",
+      "expanded_query": "How does the platform limit damage when an endpoint device is compromised? Credential lifetime, revocation paths, and hardware-bound authentication for re-entry.",
+      "strategy_a": {
+        "results": [
+          {
+            "title": "Identity and Zero-Trust Security",
+            "similarity": 0.2772
+          },
+          {
+            "title": "Observability and Event Telemetry",
+            "similarity": 0.0541
+          },
+          {
+            "title": "Deployment and CI/CD Methodology",
+            "similarity": 0.025
+          }
+        ],
+        "target_rank": 1,
+        "target_similarity": 0.2772
+      },
+      "strategy_b": {
+        "results": [
+          {
+            "title": "Identity and Zero-Trust Security",
+            "similarity": 0.5478
+          },
+          {
+            "title": "Observability and Event Telemetry",
+            "similarity": 0.2591
+          },
+          {
+            "title": "System Architecture Overview",
+            "similarity": 0.2121
+          }
+        ],
+        "target_rank": 1,
+        "target_similarity": 0.5478
+      },
+      "confidence_delta": 0.2706
+    },
+    {
+      "query": "Are audit logs written synchronously or asynchronously?",
+      "target_chunk_title": "Observability and Event Telemetry",
+      "expanded_query": "Does the security event pipeline block request handling? Telemetry write path, request lifecycle decoupling, and downstream backpressure tolerance.",
+      "strategy_a": {
+        "results": [
+          {
+            "title": "Observability and Event Telemetry",
+            "similarity": 0.5099
+          },
+          {
+            "title": "State Management and Caching",
+            "similarity": 0.178
+          },
+          {
+            "title": "Deployment and CI/CD Methodology",
+            "similarity": 0.1145
+          }
+        ],
+        "target_rank": 1,
+        "target_similarity": 0.5099
+      },
+      "strategy_b": {
+        "results": [
+          {
+            "title": "Observability and Event Telemetry",
+            "similarity": 0.5979
+          },
+          {
+            "title": "Deployment and CI/CD Methodology",
+            "similarity": 0.2958
+          },
+          {
+            "title": "State Management and Caching",
+            "similarity": 0.2597
+          }
+        ],
+        "target_rank": 1,
+        "target_similarity": 0.5979
+      },
+      "confidence_delta": 0.0879
+    },
+    {
+      "query": "How do you stop a bad release from hitting every user at once?",
+      "target_chunk_title": "Deployment and CI/CD Methodology",
+      "expanded_query": "How does the delivery pipeline reduce rollout risk? Canary deployment percentages, automated rollback triggers, and monitoring guardrails during release promotion.",
+      "strategy_a": {
+        "results": [
+          {
+            "title": "Deployment and CI/CD Methodology",
+            "similarity": 0.2448
+          },
+          {
+            "title": "Identity and Zero-Trust Security",
+            "similarity": 0.1926
+          },
+          {
+            "title": "State Management and Caching",
+            "similarity": 0.1873
+          }
+        ],
+        "target_rank": 1,
+        "target_similarity": 0.2448
+      },
+      "strategy_b": {
+        "results": [
+          {
+            "title": "Deployment and CI/CD Methodology",
+            "similarity": 0.5295
+          },
+          {
+            "title": "Observability and Event Telemetry",
+            "similarity": 0.29
+          },
+          {
+            "title": "Managing Traffic and High Availability",
+            "similarity": 0.288
+          }
+        ],
+        "target_rank": 1,
+        "target_similarity": 0.5295
+      },
+      "confidence_delta": 0.2848
+    },
+    {
+      "query": "How are repeated reads kept off the primary database?",
+      "target_chunk_title": "State Management and Caching",
+      "expanded_query": "How does the platform keep repeated read traffic off the transactional database? Redis caching, read-heavy access patterns, and reducing load on the primary PostgreSQL cluster.",
+      "strategy_a": {
+        "results": [
+          {
+            "title": "State Management and Caching",
+            "similarity": 0.4444
+          },
+          {
+            "title": "Observability and Event Telemetry",
+            "similarity": 0.1415
+          },
+          {
+            "title": "Managing Traffic and High Availability",
+            "similarity": 0.1107
+          }
+        ],
+        "target_rank": 1,
+        "target_similarity": 0.4444
+      },
+      "strategy_b": {
+        "results": [
+          {
+            "title": "State Management and Caching",
+            "similarity": 0.7566
+          },
+          {
+            "title": "Managing Traffic and High Availability",
+            "similarity": 0.3293
+          },
+          {
+            "title": "Observability and Event Telemetry",
+            "similarity": 0.3139
+          }
+        ],
+        "target_rank": 1,
+        "target_similarity": 0.7566
+      },
+      "confidence_delta": 0.3122
+    }
+  ]
+}
